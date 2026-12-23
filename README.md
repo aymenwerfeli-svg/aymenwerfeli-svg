@@ -1,6 +1,6 @@
 # Hi, I'm Aymen Werfeli 👋
 
-### Business Computing Student | Business Intelligence | Data Analyst
+### Business Computing Student | Aspiring BI & Data Analyst
 
 I'm a third-year Business Computing student, specializing in Business Intelligence, at the Institut Supérieur de Gestion de Bizerte (ISG Bizerte), Tunisia.
 
@@ -23,9 +23,10 @@ I'm continuously developing my skills through academic projects and practical le
 **Data & BI**
 
 - Power BI & DAX
-- SQL & PostgreSQL
-- Talend (ETL)
-- Data Warehousing
+- SQL, PostgreSQL & Snowflake
+- Talend & dbt
+- Apache Airflow
+- Pandas
 
 **Programming**
 
@@ -35,20 +36,34 @@ I'm continuously developing my skills through academic projects and practical le
 - PHP
 - JavaScript / TypeScript
 
-**Web & Mobile**
+**Web, Mobile & Tools**
 
 - HTML & CSS
 - React
 - Flutter
 - FastAPI
 - SQLite
+- Docker
+- Git & GitHub
 
 ## 📂 Featured Projects
 
-- **[Energy BI Project](https://github.com/aymenwerfeli-svg/energy-bi-project):** A Business Intelligence project using Python.
-- **[Contacts App](https://github.com/aymenwerfeli-svg/contacts-app):** A Flutter mobile app for contact management, connected to a FastAPI and SQLite backend.
-- **[TD3 Travel Agency](https://github.com/aymenwerfeli-svg/TD3-Travel-Agency):** A React app presenting travel destinations as cards.
-- **[Web Project](https://github.com/aymenwerfeli-svg/projet-web):** A web development project using PHP.
+### ⚡ [Energy BI](https://github.com/aymenwerfeli-svg/energy-bi-project)
+
+Team project: an end-to-end BI pipeline analyzing electricity demand and renewable energy production in California (2024).
+
+- Hourly data extracted from the EIA API with Python
+- Data warehouse in Snowflake, transformations and tests with dbt
+- Orchestration with Apache Airflow
+- Interactive Power BI dashboard
+
+### 💻 Other Projects
+
+- **[Contacts App](https://github.com/aymenwerfeli-svg/contacts-app):** Flutter mobile app for contact management, with a FastAPI and SQLite backend.
+- **[TD3 Travel Agency](https://github.com/aymenwerfeli-svg/TD3-Travel-Agency):** React app presenting travel destinations as cards.
+- **[Web Project](https://github.com/aymenwerfeli-svg/projet-web):** Web development project using PHP.
+- **[Security Fundamentals](https://github.com/aymenwerfeli-svg/fondamentaux-securite):** Security basics with Python.
+- **[Java Mini Project](https://github.com/aymenwerfeli-svg/mini-projet-java):** Academic Java project.
 
 ## 🎯 Current Goals
 
